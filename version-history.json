@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.33.38",
+      "date": "2026-12-09",
+      "platforms": {
+        "darwin-universal": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/darwin/universal/GrokBuild-darwin-universal.dmg",
+        "darwin-x64": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/darwin/x64/GrokBuild-darwin-x64.dmg",
+        "darwin-arm64": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+        "win32-x64": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/win32/x64/system-setup/GrokBuildSetup-x64-3.33.38.exe",
+        "win32-arm64": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/win32/arm64/system-setup/GrokBuildSetup-arm64-3.33.38.exe",
+        "linux-x64": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/linux/x64/Cursor-3.33.38-x86_64.AppImage",
+        "linux-arm64": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/linux/arm64/Cursor-3.33.38-aarch64.AppImage"
+      }
+    },
+    {
       "version": "3.33.36",
       "date": "2026-12-09",
       "platforms": {
@@ -1283,19 +1296,6 @@
         "win32-arm64": "https://downloader.cursor.sh/builds/24111460bf2loz1/windows/nsis/arm64",
         "linux-x64": "https://downloader.cursor.sh/builds/24111460bf2loz1/linux/appImage/x64",
         "linux-arm64": "https://downloader.cursor.sh/builds/24111460bf2loz1/linux/appImage/arm64"
-      }
-    },
-    {
-      "version": "0.42.4",
-      "date": "2024-10-29",
-      "platforms": {
-        "darwin-universal": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/mac/installer/universal",
-        "darwin-x64": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/mac/installer/x64",
-        "darwin-arm64": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/mac/installer/arm64",
-        "win32-x64": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/windows/nsis/x64",
-        "win32-arm64": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/windows/nsis/arm64",
-        "linux-x64": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/linux/appImage/x64",
-        "linux-arm64": "https://downloader.cursor.sh/builds/2410291z3bdg1dy/linux/appImage/arm64"
       }
     }
   ]
